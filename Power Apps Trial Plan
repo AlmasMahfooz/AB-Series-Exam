@@ -6,3 +6,12 @@ Trial (Standard)	         -  Tenant-level	-	Uses tenant’s DB/File/Log capacity
 Trial (Subscription-based) -	Tenant-level	-	Same as production/sandbox behavior
 Production              	 -  Tenant-level	- Full capacity consumption
 Sandbox	                   -  Tenant-level	-	Full capacity consumption
+
+
+
+Yes — admins can:
+
+✔️ Disable trial environment creation
+✔️ Restrict environment creation to specific security groups
+✔️ Delete existing trial environments
+✔️ Monitor capacity usage per environment
