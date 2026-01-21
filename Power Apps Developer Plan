@@ -1,5 +1,6 @@
 Power Apps Developer Plan license is not assigned to every user by default.
 > Users only get it if they individually sign up for the Developer Plan.
+>Each user can have up to three Developer environments.
 > Or if an admin explicitly assigns the “Power Apps for Developer” license. 
 
 Developer environments are created per user, not per tenant, and are meant only for that user’s experimentation—not for general organizational use.
