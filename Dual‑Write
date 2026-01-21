@@ -1,0 +1,7 @@
+Dual‑write tables are Dataverse tables that are linked to corresponding tables in Dynamics 365 Finance & Operations.
+They exist to ensure that business data stays synchronized across both platforms automatically and bi‑directionally.
+Think of them as paired tables:
+One table lives in Dataverse
+One table lives in F&O
+Dual‑write keeps them in sync in near real time
+
