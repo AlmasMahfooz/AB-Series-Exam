@@ -15,3 +15,6 @@ Yes — admins can:
 ✔️ Restrict environment creation to specific security groups
 ✔️ Delete existing trial environments
 ✔️ Monitor capacity usage per environment
+
+
+✔️ Sandbox, production, or trial (subscription-based) environment can be set as in administration mode so that only users with System Administrator or System Customizer security roles are able to sign in to that environment.
