@@ -1,3 +1,11 @@
+#### <b><red>Important Late-2026 / Early-2027 Changes</b></red>
+
+## • 15 November 2026: Sign-ups stopped provisioning new unmanaged developer environments.
+## • 15 December 2026: Plan retirement began, with existing unmanaged developer environments slated for suspension (making apps, flows, agents, Power Pages sites, and data unavailable).
+## • 15 January 2027: Suspended unmanaged developer environments are scheduled for deletion.
+
+                                                      ------------------------------------------------------------------------------
+
 Power Apps Developer Plan license is not assigned to every user by default.
 > Users only get it if they individually sign up for the Developer Plan.
 > Each user can have up to three Developer environments.
@@ -10,14 +18,6 @@ It's Ownership  is Personal(per user) but still visible to admins
 Dataverse with 2GB max is included.(This is other than the tenant capicity)
 Production use is not allowed
 Developer Plan can have Managed Environment
-
-
-#### <b><red>Important Late-2026 / Early-2027 Changes</b></red>
-
-## • 15 November 2026: Sign-ups stopped provisioning new unmanaged developer environments.
-## • 15 December 2026: Plan retirement began, with existing unmanaged developer environments slated for suspension (making apps, flows, agents, Power Pages sites, and data unavailable).
-## • 15 January 2027: Suspended unmanaged developer environments are scheduled for deletion.
-
 
 What Admins Can See About Developer Environments
 ----------------------------------------------------
@@ -52,4 +52,3 @@ a.Restricting environment creation to specific security groups
 b.Blocking Dataverse database creation
 c.Disabling self‑service sign‑up (tenant‑wide)
 
-My Personal Experience on this is my PowerUp Developer account.
