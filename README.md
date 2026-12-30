@@ -1,4 +1,4 @@
-# Learning-Plan-2026-
+# Learning-Plan
 
 
 AB Series
