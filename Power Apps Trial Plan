@@ -17,4 +17,13 @@ Yes — admins can:
 ✔️ Monitor capacity usage per environment
 
 
-✔️ Sandbox, production, or trial (subscription-based) environment can be set as in administration mode so that only users with System Administrator or System Customizer security roles are able to sign in to that environment.
+✔️ Sandbox, production, or trial (subscription-based) environment can be set as in administration mode so that only users with System Administrator or System Customizer security roles 
+are able to sign in to that environment.
+
+Power Apps Trial plans and Trial environments give you temporary, 30-day access to premium features—such as Dataverse, model-driven apps, and premium connectors—before requiring a 
+paid license or conversion to production. Unlike the Developer Plan, trials are designed for short-term evaluation, proofs of concept (POCs), and testing apps with real users.
+
+• Duration & Extensions: Starts at 30 days. You can extend the user trial up to two times (30 days each) for a maximum of 90 days.
+• What It Unlocks: Lets you build and run apps using premium connectors, Dataverse, and AI features across environments.
+• How to Start: Sign up on the Microsoft Power Apps 30-day trial guide using a work or school account, or click a premium feature inside Power Apps to trigger an in-app 
+trial prompt (unless blocked by your tenant admin)
